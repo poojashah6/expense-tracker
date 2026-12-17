@@ -1,0 +1,10 @@
+{
+  "statement_account": "Santander",
+  "company_names": {"LOCAL GYM LTD": "Local gym"},
+  "rules": [
+    ["Own transfers", ["YOUR FULL NAME", "ANOTHER NAME ON YOUR ACCOUNTS"]]
+  ],
+  "card_rules": [
+    ["Eating Out", ["MY LOCAL CAFE"]]
+  ]
+}

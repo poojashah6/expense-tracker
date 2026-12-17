@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Bank statements contain personal data - never commit them
+statements/
+data/
+*.pdf
+*.csv
+.DS_Store
